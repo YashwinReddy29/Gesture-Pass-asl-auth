@@ -9,12 +9,12 @@ __pycache__/
 .DS_Store
 Thumbs.db
 
-# Virtual envs
-.venv/
+# Virtual environments
 venv/
+.venv/
 
-# Large/unnecessary
+# Datasets
 Dataset/
 
-# Do not commit passwords
+# Password storage
 asl_passwords.json
